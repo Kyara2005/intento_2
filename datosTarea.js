@@ -4,7 +4,7 @@ const obtenerGifs = async () => {
 
   const request = await fetch('https://api.giphy.com/v1/gifs/search?api_key=lerx9FDWD5PH78M207Cj95ac4KTt8G3v&q=goku');
   const respuesta = await request.json();
-  console.log(respuesta.data[0].images.original.url);
+  console.log(respuesta.data[0].images.original.url); //usamos origin accede a la URL del GIF en tamaño original
 
   respuesta.data.slice(0, 8).forEach(gif => {
     const newGifCard = gifTemplate.cloneNode(true);
